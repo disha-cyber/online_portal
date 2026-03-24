@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exam Instructions</title>
+    <style>
+        body { font-family: Arial, sans-serif; background:#f4f6f9; margin:0; padding:40px; }
+        .container { max-width:800px; margin:auto; background:white; padding:30px; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+        h2 { text-align:center; margin-bottom:20px; }
+        ul { line-height:1.8; }
+        .checkbox-area { margin-top:25px; }
+        button { margin-top:20px; padding:10px 25px; font-size:16px; border:none; border-radius:5px; background:#007bff; color:white; cursor:pointer; }
+        button:disabled { background:gray; cursor:not-allowed; }
+        .paper-name { text-align:center; font-weight:bold; margin-bottom:20px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Exam Instructions</h2>
+    <div class="paper-name">Paper: {{ paper }}</div>
+    <ul>
+        <li>Total Questions: 60</li>
+        <li>Total Duration: 60 Minutes</li>
+        <li>Each question carries 1 mark.</li>
+        <li>No negative marking.</li>
+        <li>Do not refresh the page during exam.</li>
+        <li>Do not close the browser window.</li>
+        <li>Exam will auto-submit when time ends.</li>
+        <li>Switching tabs may lead to disqualification.</li>
+    </ul>
+    <form method="POST">
+        <div class="checkbox-area">
+            <input type="checkbox" id="agree" onclick="toggleButton()">
+            <label for="agree"> I have read and understood the instructions.</label>
+        </div>
+        <button type="submit" id="startBtn" disabled>Continue</button>
+    </form>
+</div>
+<script>
+function toggleButton(){
+    document.getElementById("startBtn").disabled = !document.getElementById("agree").checked;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Exam</title>
+<style>
+body { font-family: Arial; margin:0; background:#f4f6f9; }
+.header { background:#2a5298; color:white; padding:15px; display:flex; justify-content:space-between; }
+.container { padding:30px; }
+.question-box { background:white; padding:25px; border-radius:8px; }
+.palette { position: fixed; right:-270px; top:0; width:260px; height:100%; background:white; border-left:2px solid #ccc; padding:10px; transition:0.4s; overflow-y:auto; }
+.palette.open { right:0; }
+.palette button { width:40px; height:40px; margin:5px; border:none; color:white; cursor:pointer; }
+.red { background:red; }
+.green { background:green; }
+.side-button { position:fixed; right:0; top:50%; background:#2a5298; color:white; padding:10px; cursor:pointer; border-radius:8px 0 0 8px; }
+.timer { font-size:18px; font-weight:bold; }
+.nav-btn { padding:8px 14px; margin-right:10px; }
+.submit-btn { padding:10px 18px; background:green; color:white; border:none; border-radius:5px; cursor:pointer; }
+</style>
+<script>
+let timeLeft = {{ time_left }};
+function startTimer(){
+    let timer = setInterval(function(){
+        let minutes = Math.floor(timeLeft/60);
+        let seconds = timeLeft%60;
+        document.getElementById("timer").innerHTML = minutes + ":" + (seconds<10?"0":"")+seconds;
+        if(timeLeft<=0){ clearInterval(timer); window.location.href="/submit"; }
+        timeLeft--;
+    },1000);
+}
+function togglePalette(){ document.getElementById("palette").classList.toggle("open"); }
+function autoNext(){ document.getElementById("actionField").value="next"; setTimeout(()=>document.getElementById("examForm").submit(),300); }
+function goPrev(){ document.getElementById("actionField").value="prev"; document.getElementById("examForm").submit(); }
+function gotoQuestion(index){ document.getElementById("paletteAction").value="goto_"+index; document.getElementById("paletteForm").submit(); }
+window.onload = startTimer;
+</script>
+</head>
+<body>
+<div class="header">
+<div>{{ student.name }} | {{ student.usn }}</div>
+<div class="timer">Time Left: <span id="timer"></span></div>
+</div>
+
+<div class="container">
+<div class="question-box">
+<form method="POST" id="examForm">
+<h3>Question {{ current+1 }} of {{ total }}</h3>
+<p>{{ question.question }}</p>
+{% set qid = question.id|string %}
+{% set selected = answers.get(qid) %}
+<label><input type="radio" name="option" value="a" onclick="autoNext()" {% if selected=='a' %}checked{% endif %}> {{ question.option_a }}</label><br><br>
+<label><input type="radio" name="option" value="b" onclick="autoNext()" {% if selected=='b' %}checked{% endif %}> {{ question.option_b }}</label><br><br>
+<label><input type="radio" name="option" value="c" onclick="autoNext()" {% if selected=='c' %}checked{% endif %}> {{ question.option_c }}</label><br><br>
+<label><input type="radio" name="option" value="d" onclick="autoNext()" {% if selected=='d' %}checked{% endif %}> {{ question.option_d }}</label><br><br>
+
+<input type="hidden" name="action" id="actionField">
+{% if current>0 %}<button type="button" class="nav-btn" onclick="goPrev()">Previous</button>{% endif %}
+{% if current==total-1 %}<button type="button" class="submit-btn" onclick="window.location.href='/submit'">Submit Exam</button>{% endif %}
+</form>
+</div>
+</div>
+
+<div class="side-button" onclick="togglePalette()">☰</div>
+<div class="palette" id="palette">
+<h3>Questions</h3>
+<form method="POST" id="paletteForm">
+<input type="hidden" name="action" id="paletteAction">
+{% for q in questions %}
+{% set id=q.id|string %}
+{% set color = "green" if id in answers else "red" %}
+<button type="button" onclick="gotoQuestion({{ loop.index0 }})" class="{{ color }}">{{ loop.index }}</button>
+{% endfor %}
+</form>
+</div>
+</body>
+</html>

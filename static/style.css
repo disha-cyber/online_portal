@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f6f9;
+}
+
+.center-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* LOGIN */
+.login-box {
+    background: white;
+    padding: 40px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* INSTRUCTIONS */
+.instruction-box {
+    width: 600px;
+    margin: 80px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+/* PAPER */
+.paper-container {
+    text-align: center;
+    margin-top: 120px;
+}
+
+.paper-btn {
+    padding: 15px 30px;
+    margin: 10px;
+    background: #1e3a8a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* EXAM */
+.exam-wrapper {
+    display: flex;
+}
+
+.palette {
+    width: 200px;
+    background: #1e293b;
+    padding: 20px;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.palette.hide {
+    display: none;
+}
+
+.q-number {
+    width: 35px;
+    height: 35px;
+    margin: 5px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.not-answered {
+    background: #d1d5db;
+}
+
+.answered {
+    background: #22c55e;
+    color: white;
+}
+
+.review {
+    background: #f59e0b;
+    color: white;
+}
+
+.exam-content {
+    flex: 1;
+    padding: 30px;
+}
+
+.student-header {
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    padding: 10px 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.question-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.navigation-buttons {
+    margin-top: 20px;
+}
+
+.result-box {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+}

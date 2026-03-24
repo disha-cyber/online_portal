@@ -1,0 +1,314 @@
+﻿question,option_a,option_b,option_c,option_d,correct_option,paper
+What is Python?,Snake,Programming Language,Car,Game,a,4
+Which keyword is used to define a function in Python?,func,define,def,function,b,4
+What is the output of print(2+3*4)?,20,14,24,10,c ,4
+Which data type is immutable?,list,set,dictionary,tuple,d,4
+What symbol is used for comments in Python?,//,/*,#,--,a,4
+Which function gives length?,count(),size(),len(),length(),b,4
+Which loop runs fixed times?,while,do-while,for,repeat,c,4
+Which is a valid variable?,1name,_name,name-1,#NAME?,d,4
+What does HTML stand for?,Hyper Tool Markup,Hyper Text Markup Language,High Text ML,Hyperlinks Text ML,a,4
+Which tag creates hyperlink?,<p>,<a>,<link>,<href>,b,4
+CSS stands for?,Creative Style Sheets,Cascading Style Sheets,Colorful Style Sheets,Computer Style Sheets,c ,4
+Which property changes text color?,font,color,text-color,fg-color,d,4
+Java is?,Compiled only,Interpreted only,Both,None,a,4
+Which is not OOP concept?,Inheritance,Encapsulation,Compilation,Polymorphism,b,4
+Which symbol is logical AND?,&,|,&&,||,c,4
+Which database is NoSQL?,MySQL,PostgreSQL,MongoDB,Oracle,a,4
+Which HTTP method sends data?,GET,POST,PUT,DELETE,b,4
+Default port of HTTP?,21,25,80,443,c ,4
+Linux is?,OS,Compiler,Language,Editor,d,4
+Which command lists files?,ls,dir,list,show,a,4
+Which is Python framework?,Flask,Django,Both,None,b,4
+Which is frontend?,HTML,Python,SQL,C,c,4
+Which is backend?,CSS,HTML,Python,JS,d,4
+What is Git?,OS,VCS,IDE,Editor,a,4
+Git command to upload code?,git pull,git push,git init,git clone,b,4
+Which cloud is AWS?,Amazon,Google,Microsoft,Oracle,c ,4
+Which is container tool?,VMware,Docker,VirtualBox,Hyper-V,d,4
+Which port is HTTPS?,80,21,443,22,a,4
+What is SQL?,Programming,Query Language,OS,Tool,b,4
+Primary key means?,Unique,Null,Duplicate,Optional,c,4
+Which joins all rows?,INNER,LEFT,RIGHT,CROSS,a,4
+Which is CI/CD tool?,Git,Jenkins,Docker,Linux,b,4
+Which OS is open source?,Windows,MacOS,Linux,DOS,c ,4
+Which file stores styles?,.html,.js,.css,.py,a,4
+Which tag is image?,<img>,<image>,<src>,<pic>,b,4
+Which is valid IP?,256.1.1.1,192.168.1.1,abc.def,1.1.1,c ,4
+Which protocol sends email?,HTTP,FTP,SMTP,POP,d,4
+Which loop runs forever?,for,while True,do,repeat,a,4
+Which type stores True/False?,int,bool,str,char,b,4
+Which operator compares?,=,James Gosling,!=,++,c,4
+Which symbol is OR?,||,&&,|,&,d,4
+Which language is Flask?,Java,Python,C#,PHP,a,4
+Which DB stores tables?,MongoDB,Redis,MySQL,Cassandra,b,4
+Which keyword exits loop?,break,exit,stop,end,c ,4
+Which tool manages packages?,pip,npm,apt,yum,d,4
+Which is IDE?,VS Code,Chrome,Git,Terminal,a,4
+Which HTTP code is OK?,200,404,500,403,b,4
+Which error means not found?,200,403,404,500,c,4
+Which command installs package?,pip add,pip get,pip install,pip load,a,4
+Which tag is list?,<ul>,<li>,<ol>,All,a,4
+Which CSS makes bold?,font:bold,font-weight:bold,text:bold,weight:bold,b,4
+Which JS keyword declares variable?,let,define,int,var,c ,4
+Which is scripting language?,C,C++,Python,Java,d,4
+What is Python?,Snake,Programming Language,Game,Car,a,4
+Who developed Python?,Guido van Rossum,James Gosling,Dennis Ritchie,Bjarne Stroustrup,b,4
+Which keyword defines function?,func,define,def,function,c,4
+Which data type is immutable?,List,Set,Dict,Tuple,d,4
+What symbol starts comment?,//,#,/*,--,a,4
+Output of print(2+3*4)?,20,14,24,10,b,4
+Which is valid variable?,1a,_name,name-1,#NAME?,c ,4
+Length function?,len(),size(),count(),length(),d,4
+Which loop runs fixed times?,while,do,for,repeat,a,4
+Which keyword exits loop?,stop,exit,break,end,b,4
+Which type stores True/False?,int,bool,char,str,c,4
+Which operator compares?,=,==,!=,++,a,4
+Which keyword creates class?,func,class,define,struct,b,4
+Which converts string to int?,int(),str(),float(),parse(),c ,4
+Which collection stores key-value?,list,tuple,set,dict,d,4
+Which method adds item to list?,add(),append(),insert(),push(),a,4
+Which exception for invalid key?,ValueError,KeyError,TypeError,IndexError,b,4
+Which loop runs forever?,for,while True,do,repeat,c,4
+Which keyword imports module?,load,using,include,import,d,4
+Which operator checks membership?,in,is,has,==,a,4
+Index of first list element?,0,1,-1,Any,b,4
+Which keyword returns value?,exit,stop,break,return,c ,4
+Which file extension for Python?,.java,.py,.cpp,.js,d,4
+Which symbol is power?,^,**,%,//,a,4
+Which method removes last item?,pop(),remove(),delete(),clear(),b,4
+Which type is mutable?,tuple,string,list,int,c,4
+Which keyword handles errors?,try,catch,handle,except,a,4
+Which function gives input?,get(),read(),input(),scan(),b,4
+Which creates empty list?,[],{},(),<>,c ,4
+Which checks type?,type(),id(),len(),str(),a,4
+Which operator is logical AND?,&,&&,and,|,b,4
+Which operator is logical OR?,||,or,|,&,c ,4
+Which operator negates?,!,not,~,^,d,4
+Which loop checks condition first?,while,for,do,repeat,a,4
+Which keyword skips iteration?,pass,continue,break,exit,b,4
+Which converts int to string?,str(),int(),float(),parse(),c,4
+Which keyword deletes object?,remove,del,clear,pop,d,4
+Which function sorts list?,sort(),order(),arrange(),align(),a,4
+Which module generates random?,random,math,sys,os,b,4
+Which function gives absolute?,abs(),mod(),pow(),round(),c ,4
+Which keyword defines lambda?,lambda,def,func,inline,d,4
+Which function rounds number?,round(),ceil(),floor(),int(),a,4
+Which operator floor division?,/,//,%,**,b,4
+Which keyword exits program?,exit(),stop(),break(),quit(),c,4
+Which function opens file?,open(),read(),write(),load(),a,4
+Which mode writes file?,r,w,a,x,a,4
+Which mode appends file?,r,w,a,x,b,4
+Which mode reads file?,r,w,a,x,c ,4
+Which function closes file?,close(),end(),stop(),exit(),d,4
+Which keyword defines generator?,yield,return,pass,break,a,4
+Which keyword checks condition?,if,when,where,switch,b,4
+Which keyword handles else-if?,elif,elseif,else if,if else,c,4
+Which structure repeats block?,if,for,while,switch,d,4
+Which keyword defines constant?,const,final,static,None,a,4
+HTML stands for?,Hyper Tool ML,Hyper Text Markup Language,High Text ML,Hyperlinks ML,b,4
+Which tag creates link?,<a>,<p>,<link>,<href>,c ,4
+Which tag shows image?,<img>,<image>,<src>,<pic>,d,4
+Which tag creates list?,<ul>,<li>,<ol>,All,a,4
+Which input hides text?,text,email,password,number,b,4
+CSS stands for?,Creative Style,Cascading Style Sheets,Color Style,Computer Style,c,4
+Which CSS sets color?,color,text-color,font-color,bg,a,4
+Which CSS sets size?,font-size,text-size,size,scale,b,4
+Which CSS makes bold?,font:bold,font-weight:bold,text:bold,bold,c ,4
+Which CSS centers text?,align,text-align,position,center,d,4
+Which JS declares variable?,var,let,const,define,a,4
+Which JS declares constant?,var,let,const,define,b,4
+Which JS loop repeats?,for,while,do,repeat,c,4
+Which JS runs in browser?,Python,Java,JavaScript,C++,d,4
+Which keyword returns value?,return,break,stop,exit,a,4
+Which event runs on click?,onload,onclick,onhover,onpress,b,4
+Which operator compares?,=,==,===,!=,c ,4
+Which JS object handles DOM?,document,window,screen,navigator,d,4
+Which function prints output?,print(),console.log(),log(),write(),a,4
+Which keyword creates function?,function,def,func,lambda,b,4
+Which tag contains JS?,<script>,<js>,<code>,<style>,c,4
+Which tag contains CSS?,<style>,<css>,<script>,<link>,a,4
+Which file links CSS?,<link>,<style>,<script>,<meta>,b,4
+Which attribute links file?,src,href,path,url,c ,4
+Which layout uses grid?,grid,flex,float,position,a,4
+Which CSS makes responsive?,media,grid,flex,all,b,4
+Which meta sets viewport?,charset,viewport,http-equiv,name,c ,4
+Which tag defines table row?,<td>,<th>,<tr>,<table>,d,4
+Which tag defines cell?,<td>,<tr>,<th>,<table>,a,4
+Which tag defines header cell?,<th>,<td>,<tr>,<table>,b,4
+Which JS converts string to int?,parseInt(),int(),str(),Number(),c,4
+Which symbol comments JS?,//,#,<!--,/*,d,4
+Which JS array index starts?,0,1,-1,Any,a,4
+Which JS operator adds?,+,++,+=,add,b,4
+Which JS keyword exits loop?,stop,exit,break,end,c ,4
+Which tag groups elements?,<div>,<span>,<section>,all,d,4
+Which inline element?,div,p,span,section,a,4
+Which block element?,span,a,img,div,b,4
+Which CSS hides element?,hide,display:none,visibility:off,opacity:0,c,4
+Which CSS stacks elements?,z-index,position,float,grid,a,4
+Which unit is relative?,px,em,cm,in,a,4
+Which color code uses hex?,#fff,rgb(),hsl(),cmyk(),b,4
+Which protocol loads webpage?,FTP,SMTP,HTTP,TCP,c ,4
+Which tag sets title?,<title>,<head>,<meta>,<h1>,d,4
+Which tag creates form?,<form>,<input>,<textarea>,<select>,a,4
+Which input submits form?,text,button,submit,reset,b,4
+Which tag selects option?,<select>,<option>,<input>,<form>,c,4
+Which attribute required?,need,required,must,mandatory,d,4
+Which JS prevents submit?,stop(),preventDefault(),cancel(),block(),a,4
+Which CSS rounds corner?,border-radius,round,corner,radius,b,4
+Which CSS adds shadow?,box-shadow,text-shadow,shadow,all,c ,4
+Which CSS adds animation?,transition,animation,transform,keyframes,d,4
+Which property changes theme?,background,color,font,all,a,4
+Which JS storage persists?,sessionStorage,localStorage,cookie,cache,b,4
+Which operator negates?,!,not,~,^,c,4
+Which loop checks condition first?,while,for,do,repeat,a,4
+Which keyword skips iteration?,pass,continue,break,exit,b,4
+Which converts int to string?,str(),int(),float(),parse(),c ,4
+Which keyword deletes object?,remove,del,clear,pop,d,4
+Which function sorts list?,sort(),order(),arrange(),align(),a,4
+Which module generates random?,random,math,sys,os,b,4
+Which function gives absolute?,abs(),mod(),pow(),round(),c,4
+Which keyword defines lambda?,lambda,def,func,inline,d,4
+Which function rounds number?,round(),ceil(),floor(),int(),a,4
+Which operator floor division?,/,//,%,**,b,4
+Which keyword exits program?,exit(),stop(),break(),quit(),c ,4
+Which function opens file?,open(),read(),write(),load(),d,4
+Which mode writes file?,r,w,a,x,a,4
+Which mode appends file?,r,w,a,x,b,4
+Which mode reads file?,r,w,a,x,c,4
+Which function closes file?,close(),end(),stop(),exit(),a,4
+Which keyword defines generator?,yield,return,pass,break,b,4
+Which keyword checks condition?,if,when,where,switch,c ,4
+Which keyword handles else-if?,elif,elseif,else if,if else,a,4
+Which structure repeats block?,if,for,while,switch,b,4
+Which keyword defines constant?,const,final,static,None,c ,4
+HTML stands for?,Hyper Tool ML,Hyper Text Markup Language,High Text ML,Hyperlinks ML,d,4
+Which tag creates link?,<a>,<p>,<link>,<href>,a,4
+Which tag shows image?,<img>,<image>,<src>,<pic>,b,4
+Which tag creates list?,<ul>,<li>,<ol>,All,c,4
+Which input hides text?,text,email,password,number,d,4
+CSS stands for?,Creative Style,Cascading Style Sheets,Color Style,Computer Style,a,4
+Which CSS sets color?,color,text-color,font-color,bg,b,4
+Which CSS sets size?,font-size,text-size,size,scale,c ,4
+Which CSS makes bold?,font:bold,font-weight:bold,text:bold,bold,d,4
+Which CSS centers text?,align,text-align,position,center,a,4
+Which JS declares variable?,var,let,const,define,b,4
+Which JS declares constant?,var,let,const,define,c,4
+Which JS loop repeats?,for,while,do,repeat,a,4
+Which JS runs in browser?,Python,Java,JavaScript,C++,a,4
+Which keyword returns value?,return,break,stop,exit,b,4
+Which event runs on click?,onload,onclick,onhover,onpress,c ,4
+Which operator compares?,=,==,===,!=,d,4
+Which JS object handles DOM?,document,window,screen,navigator,a,4
+Which function prints output?,print(),console.log(),log(),write(),b,4
+Which keyword creates function?,function,def,func,lambda,c,4
+Which tag contains JS?,<script>,<js>,<code>,<style>,d,4
+Which tag contains CSS?,<style>,<css>,<script>,<link>,a,4
+Which file links CSS?,<link>,<style>,<script>,<meta>,b,4
+Which attribute links file?,src,href,path,url,c ,4
+Which layout uses grid?,grid,flex,float,position,d,4
+Which CSS makes responsive?,media,grid,flex,all,a,4
+Which meta sets viewport?,charset,viewport,http-equiv,name,b,4
+Which tag defines table row?,<td>,<th>,<tr>,<table>,c,4
+Which tag defines cell?,<td>,<tr>,<th>,<table>,a,4
+Which tag defines header cell?,<th>,<td>,<tr>,<table>,b,4
+Which JS converts string to int?,parseInt(),int(),str(),Number(),c ,4
+Which symbol comments JS?,//,#,<!--,/*,d,4
+Which JS array index starts?,0,1,-1,Any,a,4
+Which JS operator adds?,+,++,+=,add,b,4
+Which JS keyword exits loop?,stop,exit,break,end,c ,4
+Which tag groups elements?,<div>,<span>,<section>,all,d,4
+Which inline element?,div,p,span,section,a,4
+Which block element?,span,a,img,div,b,4
+Which CSS hides element?,hide,display:none,visibility:off,opacity:0,c,4
+Which CSS stacks elements?,z-index,position,float,grid,d,4
+Which unit is relative?,px,em,cm,in,a,4
+Which color code uses hex?,#fff,rgb(),hsl(),cmyk(),b,4
+Which protocol loads webpage?,FTP,SMTP,HTTP,TCP,c ,4
+Which tag sets title?,<title>,<head>,<meta>,<h1>,d,4
+Which tag creates form?,<form>,<input>,<textarea>,<select>,a,4
+Which input submits form?,text,button,submit,reset,b,4
+Which tag selects option?,<select>,<option>,<input>,<form>,c,4
+Which attribute required?,need,required,must,mandatory,a,4
+Which JS prevents submit?,stop(),preventDefault(),cancel(),block(),b,4
+Which CSS rounds corner?,border-radius,round,corner,radius,c ,4
+Which CSS adds shadow?,box-shadow,text-shadow,shadow,all,d,4
+Which CSS adds animation?,transition,animation,transform,keyframes,a,4
+Which property changes theme?,background,color,font,all,b,4
+Which JS storage persists?,sessionStorage,localStorage,cookie,cache,c,4
+Which operator negates?,!,not,~,^,d,4
+Which loop checks condition first?,while,for,do,repeat,a,4
+Which keyword skips iteration?,pass,continue,break,exit,b,4
+Which converts int to string?,str(),int(),float(),parse(),c ,4
+Which keyword deletes object?,remove,del,clear,pop,d,4
+Which function sorts list?,sort(),order(),arrange(),align(),a,4
+Which module generates random?,random,math,sys,os,b,4
+Which function gives absolute?,abs(),mod(),pow(),round(),c,4
+Which keyword defines lambda?,lambda,def,func,inline,a,4
+Which function rounds number?,round(),ceil(),floor(),int(),b,4
+Which operator floor division?,/,//,%,**,c ,4
+Which keyword exits program?,exit(),stop(),break(),quit(),a,4
+Which function opens file?,open(),read(),write(),load(),b,4
+Which mode writes file?,r,w,a,x,c ,4
+Which mode appends file?,r,w,a,x,d,4
+Which mode reads file?,r,w,a,x,a,4
+Which function closes file?,close(),end(),stop(),exit(),b,4
+Which keyword defines generator?,yield,return,pass,break,c,4
+Which keyword checks condition?,if,when,where,switch,d,4
+Which keyword handles else-if?,elif,elseif,else if,if else,a,4
+Which structure repeats block?,if,for,while,switch,b,4
+Which keyword defines constant?,const,final,static,None,c ,4
+HTML stands for?,Hyper Tool ML,Hyper Text Markup Language,High Text ML,Hyperlinks ML,d,4
+Which tag creates link?,<a>,<p>,<link>,<href>,a,4
+Which tag shows image?,<img>,<image>,<src>,<pic>,b,4
+Which tag creates list?,<ul>,<li>,<ol>,All,c,4
+Which input hides text?,text,email,password,number,a,4
+CSS stands for?,Creative Style,Cascading Style Sheets,Color Style,Computer Style,a,4
+Which CSS sets color?,color,text-color,font-color,bg,b,4
+Which CSS sets size?,font-size,text-size,size,scale,c ,4
+Which CSS makes bold?,font:bold,font-weight:bold,text:bold,bold,d,4
+Which CSS centers text?,align,text-align,position,center,a,4
+Which JS declares variable?,var,let,const,define,b,4
+Which JS declares constant?,var,let,const,define,c,4
+Which JS loop repeats?,for,while,do,repeat,d,4
+Which JS runs in browser?,Python,Java,JavaScript,C++,a,4
+Which keyword returns value?,return,break,stop,exit,b,4
+Which event runs on click?,onload,onclick,onhover,onpress,c ,4
+Which operator compares?,=,==,===,!=,d,4
+Which JS object handles DOM?,document,window,screen,navigator,a,4
+Which function prints output?,print(),console.log(),log(),write(),b,4
+Which keyword creates function?,function,def,func,lambda,c,4
+Which tag contains JS?,<script>,<js>,<code>,<style>,a,4
+Which tag contains CSS?,<style>,<css>,<script>,<link>,b,4
+Which file links CSS?,<link>,<style>,<script>,<meta>,c ,4
+Which attribute links file?,src,href,path,url,d,4
+Which layout uses grid?,grid,flex,float,position,a,4
+Which CSS makes responsive?,media,grid,flex,all,b,4
+Which meta sets viewport?,charset,viewport,http-equiv,name,c,4
+Which tag defines table row?,<td>,<th>,<tr>,<table>,d,4
+Which tag defines cell?,<td>,<tr>,<th>,<table>,a,4
+Which tag defines header cell?,<th>,<td>,<tr>,<table>,b,4
+Which JS converts string to int?,parseInt(),int(),str(),Number(),c ,4
+Which symbol comments JS?,//,#,<!--,/*,d,4
+Which JS array index starts?,0,1,-1,Any,a,4
+Which JS operator adds?,+,++,+=,add,b,4
+Which JS keyword exits loop?,stop,exit,break,end,c,4
+Which tag groups elements?,<div>,<span>,<section>,all,a,4
+Which inline element?,div,p,span,section,b,4
+Which block element?,span,a,img,div,c ,4
+Which CSS hides element?,hide,display:none,visibility:off,opacity:0,a,4
+Which CSS stacks elements?,z-index,position,float,grid,b,4
+Which unit is relative?,px,em,cm,in,c ,4
+Which color code uses hex?,#fff,rgb(),hsl(),cmyk(),d,4
+Which protocol loads webpage?,FTP,SMTP,HTTP,TCP,a,4
+Which tag sets title?,<title>,<head>,<meta>,<h1>,b,4
+Which tag creates form?,<form>,<input>,<textarea>,<select>,c,4
+Which input submits form?,text,button,submit,reset,d,4
+Which tag selects option?,<select>,<option>,<input>,<form>,a,4
+Which attribute required?,need,required,must,mandatory,b,4
+Which JS prevents submit?,stop(),preventDefault(),cancel(),block(),c ,4
+Which CSS rounds corner?,border-radius,round,corner,radius,d,4
+Which CSS adds shadow?,box-shadow,text-shadow,shadow,all,a,4
+Which CSS adds animation?,transition,animation,transform,keyframes,b,4
+Which property changes theme?,background,color,font,all,c,4
+Which JS storage persists?,sessionStorage,localStorage,cookie,cache,a,4

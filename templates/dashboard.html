@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - Online Examination</title>
+    <style>
+        body { margin:0; font-family: Arial, Helvetica, sans-serif; background: #f4f6f9; }
+        .header { background: #2a5298; color: white; padding: 15px 30px; display:flex; justify-content:space-between; }
+        .logout-btn { background: white; color: #2a5298; padding: 8px 15px; border-radius:5px; text-decoration:none; font-weight:bold; }
+        .container { padding: 40px; }
+        .card { background:white; padding:30px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.1); }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th { background:#2a5298; color:white; padding:12px; text-align:center; }
+        td { padding:12px; text-align:center; border-bottom:1px solid #ddd; }
+        .start-btn { background:green; color:white; padding:6px 14px; border-radius:5px; text-decoration:none; font-weight:bold; }
+        .no-papers { text-align:center; padding:20px; color:#777; font-weight:bold; }
+    </style>
+</head>
+<body>
+<div class="header">
+    <h2>Online Examination Dashboard</h2>
+    <div>
+        {{ session.student.name }} | {{ session.student.usn }}
+        &nbsp;&nbsp;
+        <a href="/logout" class="logout-btn">Logout</a>
+    </div>
+</div>
+
+<div class="container">
+<div class="card">
+    <h3>Active Papers</h3>
+    {% if papers|length == 0 %}
+        <div class="no-papers">No active exams available right now.</div>
+    {% else %}
+    <table>
+        <tr><th>Paper</th><th>Action</th></tr>
+        {% for paper in papers %}
+        <tr>
+            <td>{{ paper.name }}</td>
+            <td><a href="{{ url_for('instructions', paper=paper.name) }}" class="start-btn">Start Exam</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% endif %}
+</div>
+</div>
+</body>
+</html>
