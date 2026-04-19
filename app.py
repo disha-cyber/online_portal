@@ -7,16 +7,11 @@ app = Flask(__name__)
 app.secret_key = "exam_secret_key"
 
 # ================= DATABASE =================
-import os
-import mysql.connector
-
 db = mysql.connector.connect(
-    host=os.getenv("DB_HOST"),
-    port=os.getenv("DB_PORT"),
-    user=os.getenv("DB_USER"),
-    password=os.getenv("DB_PASS"),
-    database=os.getenv("DB_NAME")
-)
+    host="localhost",
+    user="root",
+    password="$Shreeda123",
+    database="exam_portal"
 )
 cursor = db.cursor(dictionary=True, buffered=True)
 
@@ -136,6 +131,7 @@ def start_exam(paper):
         session["current"] = 0
 
     return redirect("/exam")
+
 # ================= EXAM =================
 @app.route("/exam", methods=["GET", "POST"])
 def exam():
